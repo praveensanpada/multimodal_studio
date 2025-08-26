@@ -1,0 +1,31 @@
+🌍 Image Generation Prompts (Paired with Real-life Topics)
+
+Healthcare (vaccines explained to kids)
+“A colorful comic-style illustration of superheroes fighting tiny virus monsters inside a child’s body, educational and friendly, digital art, Pixar style.”
+
+Climate & Environment
+“A photorealistic aerial view of a coastal city partially flooded by rising sea levels, dramatic cinematic lighting, 8k detail, documentary style.”
+
+Education
+“A bright modern study desk setup with textbooks, a laptop, sticky notes, and motivational quotes on the wall, cozy lighting, ultra realistic photo.”
+
+Business & Startups
+“A 3D concept art of eco-friendly houses built from recycled plastic bricks, futuristic sustainable neighborhood, vivid colors, architectural visualization.”
+
+Technology & AI in Healthcare
+“A futuristic hospital lab where AI holograms analyze human DNA, high-tech glowing screens, sci-fi cinematic style, ultra detailed.”
+
+Cultural Insight (festivals of light)
+“A split-scene artwork showing Diwali lamps, Hanukkah menorah, and Chinese lanterns glowing together in harmony, vibrant colors, ultra detailed digital painting.”
+
+Travel & Exploration (Tokyo)
+“A wide-angle night shot of Shibuya Crossing in Tokyo, glowing neon signs, bustling crowd, cinematic photography, 35mm lens, ultra detailed.”
+
+History (fall of Rome)
+“A dramatic painting of ancient Roman ruins crumbling into dust, dark stormy skies, symbolic representation of empire collapse, oil painting style.”
+
+Personal Growth (motivation)
+“A symbolic digital illustration of a person climbing a mountain with a sunrise in the background, representing resilience and hope, epic inspirational art.”
+
+Global Economy (inflation)
+“A surreal illustration of a grocery cart filled with floating coins and bills, prices rising on digital screens in the background, modern infographic style.”

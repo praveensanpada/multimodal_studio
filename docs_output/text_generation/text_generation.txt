@@ -1,0 +1,31 @@
+📝 10 Unique Text Generation Prompts (Global & Real-life Use Cases)
+
+Healthcare (explain like I’m 12)
+“Explain how vaccines work to a 12-year-old using a fun story about superheroes and villains.”
+
+Climate & Environment (global issue)
+“Summarize the top 5 challenges caused by climate change in coastal cities worldwide, in 150 words.”
+
+Education (practical)
+“Write a study tip guide for students preparing for university entrance exams, with 5 easy-to-follow strategies.”
+
+Business & Startups (real-life use)
+“Draft a one-paragraph elevator pitch for a startup that turns plastic waste into affordable housing materials.”
+
+Technology & AI (current affairs)
+“Explain how generative AI can be used in healthcare for early disease detection, but also highlight one major ethical risk.”
+
+Cultural Insight (worldwide diversity)
+“Describe how festivals of light (like Diwali, Hanukkah, and Lantern Festival) bring communities together across cultures.”
+
+Travel & Exploration (practical + inspiring)
+“Create a 3-day travel itinerary for a first-time visitor to Tokyo, balancing food, culture, and modern attractions.”
+
+History & Lessons Learned
+“Write a short reflection on what businesses today can learn from the fall of the Roman Empire.”
+
+Personal Growth & Motivation
+“Write a motivational note for someone who just lost their job, focusing on resilience and new opportunities.”
+
+Global Economy (simplified)
+“Explain inflation and why prices rise over time, in simple language with an everyday shopping example.”
