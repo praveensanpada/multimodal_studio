@@ -1,0 +1,9 @@
+{
+  "prompt": "Side profile of a majestic Bengal tiger walking through tall wet grass in monsoon rain, mist rising in the background, cinematic shot, ultra sharp 8k detail.",
+  "params": {
+    "steps": 6,
+    "guidance": 2.5,
+    "width": 512,
+    "height": 512
+  }
+}

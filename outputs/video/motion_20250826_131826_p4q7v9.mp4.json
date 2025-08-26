@@ -1,0 +1,25 @@
+{
+  "scenes": [
+    {
+      "image": "outputs/images/image_20250825_181104_1a4122.png",
+      "duration": 2.0,
+      "motion": "zoom_in",
+      "overlays": [
+        {
+          "text": "My Motion Video",
+          "start": 0.2,
+          "end": 1.8,
+          "pos": [
+            "center",
+            "bottom"
+          ],
+          "fontsize": 42,
+          "fade": 0.3
+        }
+      ]
+    }
+  ],
+  "fps": 12,
+  "crossfade": 0.4,
+  "audio": null
+}

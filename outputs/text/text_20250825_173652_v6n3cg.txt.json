@@ -1,0 +1,8 @@
+{
+  "prompt": "Write a 4-line poem about the monsoon in Mumbai.",
+  "params": {
+    "max_tokens": 256,
+    "temperature": 0.7,
+    "top_p": 0.9
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "prompt": "A cinematic portrait of a Bengal tiger in monsoon rain, ultra detailed, 35mm.",
+  "params": {
+    "steps": 6,
+    "guidance": 2.5,
+    "width": 512,
+    "height": 512
+  }
+}

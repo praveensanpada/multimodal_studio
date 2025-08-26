@@ -1,0 +1,8 @@
+{
+  "images": [
+    "outputs/images/image_20250825_181104_1a4122.png"
+  ],
+  "audio": "outputs/music/music_20250825_181812_f74314.wav",
+  "sec_per_img": 1.6,
+  "fps": 17
+}
