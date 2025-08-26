@@ -1,0 +1,94 @@
+multimodal_studio/
+├─ app/
+│  ├─ streamlit_app.py
+│  ├─ core/
+│  │  ├─ model_registry.py
+│  │  ├─ utils.py
+│  │  └─ __init__.py
+│  ├─ services/
+│  │  ├─ text/llm_service.py
+│  │  ├─ image/sd_service.py
+│  │  ├─ tts/tts_service.py
+│  │  ├─ music/music_service.py
+│  │  ├─ video/video_service.py
+│  │  └─ __init__.py
+│  └─ __init__.py
+├─ configs/
+│  ├─ models.yaml
+│  └─ presets.yaml
+├─ models/
+│  └─ README.md
+├─ outputs/
+│  ├─ text/
+│  ├─ images/
+│  ├─ audio/
+│  ├─ music/
+│  └─ video/
+├─ scripts/
+│  └─ bootstrap_models.py
+├─ .env.example
+├─ requirements.txt
+└─ README.md
+
+
+---
+
+# 3) One-shot setup & run (copy this sequence)
+
+```bash
+# 0) (recommended) clear broken apt repos if you had issues before
+# sudo sed -i 's/^\s*deb /# deb /' /etc/apt/sources.list.d/opera-stable.list 2>/dev/null || true
+# sudo sed -i 's/^\s*deb /# deb /' /etc/apt/sources.list.d/protonvpn-stable.list 2>/dev/null || true
+sudo apt update
+sudo apt install -y python3-venv ffmpeg espeak-ng
+
+# 1) enter project & venv
+cd ~/Desktop/Vinfotech/Praveen/GenAI/multimodal_studio
+python3 -m venv .multimodal_app_venv
+source .multimodal_app_venv/bin/activate
+
+# 2) deps
+pip install --upgrade pip setuptools wheel
+pip install --no-cache-dir -r requirements.txt
+
+# 3) model caches inside project (optional but good)
+echo 'export HF_HOME=$PWD/models/hf_cache' >> ~/.bashrc
+echo 'export TORCH_HOME=$PWD/models/torch_cache' >> ~/.bashrc
+source ~/.bashrc
+
+# 4) env
+cp .env.example .env
+# edit .env and ensure LLM_GGUF_PATH matches the actual file you download
+
+# 5) download models (TinyLlama GGUF + MusicGen + LCM); accept SD1.5 license & place diffusers folder
+pip install huggingface_hub
+python scripts/bootstrap_models.py
+
+# Put SD1.5 diffusers folder at:
+# models/stable_diffusion/sd15/
+# (must be a proper diffusers directory, not just .safetensors)
+
+# 6) run
+streamlit run app/streamlit_app.py
+
+rm -rf ~/.cache/huggingface/* ~/.cache/torch/*
+
+mkdir -p models/stable_diffusion/sd21
+python - <<'PY'
+from huggingface_hub import snapshot_download
+snapshot_download(
+    repo_id="stabilityai/stable-diffusion-2-1-base",
+    local_dir="models/stable_diffusion/sd21",
+    local_dir_use_symlinks=False
+)
+PY
+
+CUDA_VISIBLE_DEVICES="" streamlit run app/streamlit_app.py
+
+pip install "pillow<10"
+
+streamlit cache clear
+
+sudo apt update
+sudo apt install -y fonts-dejavu
+

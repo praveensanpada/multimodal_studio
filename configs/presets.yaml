@@ -1,0 +1,11 @@
+image_presets:
+  fast_draft: {steps: 6, guidance_scale: 2.0, height: 512, width: 512}
+  quality:    {steps: 12, guidance_scale: 4.0, height: 768, width: 768}
+  tiny_icon:  {steps: 6, guidance_scale: 2.0, height: 384, width: 384}
+
+music_presets:
+  short_ambient: {duration_seconds: 10}
+  short_beat:    {duration_seconds: 12}
+
+text_presets:
+  default: {max_tokens: 512, temperature: 0.7, top_p: 0.9}

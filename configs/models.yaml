@@ -1,0 +1,25 @@
+llm:
+  name: TinyLlama-1.1B-Chat-Q4
+  type: gguf
+  path: ${LLM_GGUF_PATH}
+  params:
+    n_ctx: 4096
+    n_threads: auto
+    n_gpu_layers: 0
+
+image:
+  sd15_path: ${SD15_PATH}
+  lcm_lora_path: ${LCM_LORA_PATH}
+  height: 512
+  width: 512
+  steps: 6
+  guidance_scale: 2.5
+
+music:
+  provider: audiocraft
+  path: ${MUSICGEN_PATH}
+  duration_seconds: 12
+
+tts:
+  engine: ${TTS_ENGINE}
+  piper_model: ${PIPER_MODEL_PATH}

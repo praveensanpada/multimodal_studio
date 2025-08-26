@@ -1,0 +1,32 @@
+# Core
+streamlit==1.37.1
+python-dotenv==1.0.1
+PyYAML==6.0.2
+numpy==1.24.4
+pillow==10.4.0
+
+# LLM (CPU) via llama.cpp
+llama-cpp-python==0.2.76
+
+# Diffusers (Stable Diffusion) — CPU
+torch==2.2.2
+accelerate==0.30.1
+transformers==4.37.2
+diffusers==0.27.2
+safetensors==0.4.3
+# keeps compatibility for diffusers 0.27.2 on Py3.8
+huggingface_hub==0.20.2
+tokenizers==0.15.2
+typing-extensions==4.9.0
+
+# Audio / Music / Video
+soundfile==0.12.1
+scipy==1.10.1
+moviepy==1.0.3
+pyttsx3==2.90
+
+# Optional: MusicGen (CPU)
+audiocraft==1.0.0
+
+# Optional: ONNX/OpenVINO acceleration for SD (CPU only)
+onnxruntime==1.18.1

@@ -1,0 +1,88 @@
+# --- Python / build ---
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.build/
+dist/
+build/
+
+# --- Virtual envs ---
+.venv/
+venv/
+env/
+.multimodal_venv/
+.multimodal_app_venv/
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.code-workspace
+
+# --- Logs / checkpoints ---
+*.log
+logs/
+checkpoints/
+*.ckpt
+
+# --- App/runtime cache (Streamlit, HF, Torch, etc.) ---
+.streamlit/cache/
+.streamlit/cache*/
+.streamlit/secrets.toml
+.huggingface/
+cache/
+.cache/
+models/hf_cache/
+models/torch_cache/
+**/.ipynb_checkpoints/
+
+# --- Project models (keep out of git; they’re huge) ---
+models/
+# If you want to keep folder structure, unignore placeholders:
+!models/.gitkeep
+!models/README.md
+
+# --- Outputs (generated media) ---
+outputs/
+!outputs/.gitkeep
+!outputs/README.md
+
+# --- Data (if you stage datasets locally) ---
+data/
+!data/.gitkeep
+!data/README.md
+
+# --- Environment / secrets ---
+.env
+.env.*
+*.env
+*.secret
+secrets.toml
+
+# --- MoviePy / FFMPEG temp files ---
+*.mp4~
+*.wav~
+*.tmp
+temp_audio/
+temp_video/
+moviepy_temp/
+**/moviepy_temp/
+
+# --- Node/JS (if any frontend bits sneak in) ---
+node_modules/
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+
+# --- Misc large or binary blobs ---
+*.bin
+*.safetensors
+*.gguf
+*.pt
+*.onnx
+
+# --- Jupyter (in case you use notebooks) ---
+.ipynb_checkpoints/
+*.ipynb
